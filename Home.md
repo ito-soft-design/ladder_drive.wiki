@@ -1,4 +1,6 @@
 Welcome to the escalator wiki!
 
 
-[[mnemonic]]
+- [[Mnemonic]]
+
+- [[Data Type]]
