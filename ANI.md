@@ -1,6 +1,6 @@
 ## Description
 
-Read status of bit device and invert. (X,Y,M)  
+Read status of a bit device and invert. (X,Y,M)  
 Then calculator logical and with previous result.
 
 ### Uses
