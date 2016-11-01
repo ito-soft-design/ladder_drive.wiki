@@ -1,6 +1,6 @@
 ## Description
 
-Read status of a bit device and invert. (X,Y,M)
+Read status of a bit device and invert it. (X,Y,M)
 
 ### Uses
 
