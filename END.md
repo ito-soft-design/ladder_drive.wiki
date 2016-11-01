@@ -2,6 +2,10 @@
 
 End program.
 
+## Uses
+
+END
+
 ## Implemented PLCs
 
 - MITSUBHISI
