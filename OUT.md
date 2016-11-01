@@ -1,6 +1,6 @@
 ## Description
 
-Output the previous result to bit device. (X,Y,M)  
+Output the previous result to a bit device. (X,Y,M)  
 
 ### Uses
 
