@@ -1,7 +1,7 @@
 ## Description
 
 Read status of a bit device. (X,Y,M)  
-Then calculator logical and with previous result.
+Then calculate logical and with previous result.
 
 ### Uses
 
