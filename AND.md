@@ -1,0 +1,18 @@
+## Description
+
+Read status of bit device. (X,Y,M)
+Then calculator logical and with previous result.
+
+### Uses
+
+AND bit_device
+
+ie) AND M0
+
+## Implemented PLCs
+
+- MITSUBHISI
+    - iQ-R: R08CPU
+
+<hr />
+back to [[mnemonic]]
