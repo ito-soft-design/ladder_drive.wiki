@@ -1,6 +1,6 @@
 ## Description
 
-Read status of bit device. (X,Y,M)
+Read status of a bit device. (X,Y,M)
 
 ### Uses
 
