@@ -4,7 +4,7 @@
 |10|[[LD]]|[[LDI]]|LDP|LDPI|LDF|LDFI|MC|MCR|
 |20|[[AND]]|[[ANI]]|ANDP|ANPI|ANDF|ANFI|
 |30|[[OR]]|[[ORI]]|ORP|ORPI|ORF|ORFI|
-|40|[[OUT]]|[[OUTI]]|MPS|MPD|MPP| |
+|40|[[OUT]]|[[OUTI]]|MPS|MRD|MPP| |
 |50|SET|RST|PLS| |PLF||
 |60|FF||| |||
 |70|
