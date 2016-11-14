@@ -1,0 +1,35 @@
+## SD0
+
+Interaction register; programmer to plc.
+
+|bits|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1|0|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| | | | | | | | | | | | | | |clear program request|stop request| |
+
+### stop request
+
+0 : no request  
+1 : "stop request" to the plc. If it was accepted, "running cycle" bit in SD1 is turn off(0).  
+
+### clear program request
+
+0 : no request  
+1 : "clear program request" to the plc. If it was accepted, "cleared program" bit in SD1 is turn on(0).  
+
+## SD1
+
+Interaction register; plc to programmer.
+
+|bits|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1|0|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| | | | | | | | | | | | | | |cleared program|running cycle| |
+
+### running cycle
+
+If it's on(1), the plc is running.
+
+### cleared program
+
+Turn on it when program was cleared by "clear program request".  
+Turn off it when "clear program request" is turn off.  
+
