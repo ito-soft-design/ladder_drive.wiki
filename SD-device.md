@@ -1,4 +1,8 @@
-## SD0
+## TOC
+
+[SD0](#sd0) [SD1](#sd1) [SD4-SD7](#sd4)
+
+## <a name="sd0"> SD0
 
 Interaction register; programmer to plc.
 
@@ -16,7 +20,7 @@ Interaction register; programmer to plc.
 0 : no request  
 1 : "clear program request" to the plc. If it was accepted, "cleared program" bit in SD1 is turn on(0).  
 
-## SD1
+## <a name="sd1"> SD1
 
 Interaction register; plc to programmer.
 
@@ -32,4 +36,14 @@ If it's on(1), the plc is running.
 
 Turn on it when program was cleared by "clear program request".  
 Turn off it when "clear program request" is turn off.  
+
+
+## <a name="sd4"> SD4-SD7
+
+Result stacks.
+This area is used to record bit status at each point of the program.
+
+SD4: Stack pointer
+SD5 - SD7: Stack
+
 
