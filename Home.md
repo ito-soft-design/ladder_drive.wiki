@@ -5,4 +5,6 @@ Welcome to the escalator wiki!
 
 - [[Data Type]]
 
+- [[SC device]]
+
 - [[SD device]]
