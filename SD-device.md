@@ -43,7 +43,7 @@ Turn off it when "clear program request" is turn off.
 Result stacks.  
 This area is used to record bit status at each point of the program.  
 
-SD4: Stack pointer  
+SD4: Stack level  
 SD5 - SD7: Stack  
 
 
