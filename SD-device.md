@@ -40,8 +40,8 @@ Turn off it when "clear program request" is turn off.
 
 ## <a name="sd4"> SD4-SD7
 
-Result stacks.
-This area is used to record bit status at each point of the program.
+Result stacks.  
+This area is used to record bit status at each point of the program.  
 
 SD4: Stack pointer
 SD5 - SD7: Stack
