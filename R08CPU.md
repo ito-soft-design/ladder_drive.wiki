@@ -5,8 +5,8 @@ Information of implementation.
 
 |Virtual Device|Actual Device|Number of devices|Defined Global Label|
 |:--|:--|:--|:--|
-|X0-X3ff|X0-X3FF|1024|X_DEVICES|
-|Y0-Y3ff|Y0-Y3FF|1024|Y_DEVICES|
+|X0-X3FF|X0-X3FF|1024|X_DEVICES|
+|Y0-Y3FF|Y0-Y3FF|1024|Y_DEVICES|
 |M0-M1023|M0-M1023|1024|M_DEVICES|
 |C0-C255|C0-C255|256|C_DEVICES|
 |T0-C255|T0-C255|256|T_DEVICES|
