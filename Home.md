@@ -8,3 +8,5 @@ Welcome to the escalator wiki!
 - [[SC device]]
 
 - [[SD device]]
+
+- [[PLC]]
