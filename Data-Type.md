@@ -32,6 +32,9 @@ Specify a device type.
 |11|SD|H|TS|CS|
 
 
+[![https://gyazo.com/23edfaac11bff449d1008571101290bb](https://i.gyazo.com/23edfaac11bff449d1008571101290bb.png)](https://gyazo.com/23edfaac11bff449d1008571101290bb)
+
+
 e.g.)
 
 X0 => [10h 00h]
@@ -39,3 +42,5 @@ X0 => [10h 00h]
 X100 => [90h 01h 00h]    # Big endian style
 
 X100 => [90h 00h 01h]    # Little endian style
+
+127 => [7fh]
