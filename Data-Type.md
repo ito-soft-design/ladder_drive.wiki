@@ -37,7 +37,7 @@ Specify a device type.
 
 e.g.)
 
-X0 => [10h 00h]
+X0 => [80h 00h]
 
 X100 => [90h 01h 00h]    # Big endian style
 
