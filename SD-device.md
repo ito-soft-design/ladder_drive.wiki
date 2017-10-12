@@ -1,6 +1,6 @@
 ## TOC
 
-[SD0](#sd0) [SD1](#sd1) [SD4-SD7](#sd4)
+[SD0](#sd0) [SD1](#sd1) [SD4-SD7](#sd4) [SD16-SD29](#sd16)
 
 ## <a name="sd0"> SD0
 
@@ -43,7 +43,19 @@ Turn off it when "clear program request" is turn off.
 Result stacks.  
 This area is used to record bit status at each point of the program.  
 
-SD4: Stack level  
-SD5 - SD7: Stack  
+- SD4: Stack level  
+- SD5 - SD7: Stack  
+
+
+## <a name="sd16"> SD16-SD29
+
+Reserved for [irBoard](http://irboard.itosoft.com).  
+This area is used to interact with [irBoard](http://irboard.itosoft.com).  
+
+- SD16: Current display page No. (irBoard -> PLC)
+- SD17: Communication status. (irBoard -> PLC)
+- SD18: Request to display page No. (PLC -> irBoard)
+- SD19: Status of PLC. (PLC -> PLC)
+- SD20-SD29: Permission (irBoard -> PLC)
 
 
