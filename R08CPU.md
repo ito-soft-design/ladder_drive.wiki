@@ -18,8 +18,9 @@ Information of implementation.
 |H0-H1023|D3072-D4095|1024|PROGRAM_TABLE|
 
 ### Map of D Device
+
 |Actual Device|Virtual Device|Latch|
-|:--|:--|:--| |
+|:--|:--|:--|
 |D0-D1023|D0-D1023| |
 |D1024-D2047|SD0-SD1023| |
 |D2048-D3071|H0-H1023| ◯ |
