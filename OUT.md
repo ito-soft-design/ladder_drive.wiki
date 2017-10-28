@@ -11,8 +11,8 @@ ie) OUT Y0
 OUT bit_device value
 if bit_device is timer or counter, append time or preset value.
 
-ie) OUT T0 1.0
-ie) OUT C0 100
+ie) OUT T0 1.0  
+ie) OUT C0 100  
 
 ## Implemented PLCs
 
