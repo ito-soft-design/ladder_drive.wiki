@@ -3,7 +3,7 @@
 Specify a value type.
 
 |7|6|5| |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:--|
+|:-:|:-:|:-:|:-:|
 |0|||Immediate value. 6-0bit|
 |1|0|0|as a bit data|
 |1|0|1|as a word data|
