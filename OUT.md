@@ -8,8 +8,8 @@ OUT bit_device
 
 ie) OUT Y0
 
-OUT bit_device value
-if bit_device is timer or counter, append time or preset value.
+OUT bit_device value  
+if bit_device is timer or counter, append time or preset value.  
 
 ie) OUT T0 1.0  
 ie) OUT C0 100  
